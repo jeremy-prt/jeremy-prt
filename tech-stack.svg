@@ -95,7 +95,7 @@
 </g>
 
 
-  <text x="812" y="488" class="footer" text-anchor="end" opacity="0">~ 837 commits / year since 2024<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.8s" fill="freeze"/></text>
+  <text x="812" y="488" class="footer" text-anchor="end" opacity="0">~ 836 commits / year since 2024<animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.8s" fill="freeze"/></text>
 
   <g transform="translate(640,185) scale(0.85)">
   <text x="8" y="30" fill="#60a5fa" font-size="9" opacity="0">✦<animate attributeName="opacity" values="0;0.8;0" dur="2.8s" repeatCount="indefinite"/></text>
